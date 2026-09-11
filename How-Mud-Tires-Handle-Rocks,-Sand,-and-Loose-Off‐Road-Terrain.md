@@ -22,6 +22,6 @@ Choosing the Right Off-Road Tires
 
 Not every off-road driver needs the same type of tire. Before searching for [off road tires for sale](https://www.yokohamatire.com/tire-search/by-application/off-road), consider how frequently you drive off pavement, the terrain you encounter, your vehicle's tire size, and how much highway driving you do.
 
-For drivers who spend considerable time on challenging trails, aggressive off-road tires may offer the characteristics they need. Those who regularly switch between highways and trails may want a tire designed to provide a balance between on-road and off-road performance.
+For drivers who spend considerable time on challenging trails, aggressive [off-road tires](https://www.yokohamatire.com/geolandar-tires) may offer the characteristics they need. Those who regularly switch between highways and trails may want a tire designed to provide a balance between on-road and off-road performance.
 
 The right choice ultimately depends on your vehicle and driving conditions. Explore available off-road tire options and compare tread designs and applications to find tires suited to your next adventure.
